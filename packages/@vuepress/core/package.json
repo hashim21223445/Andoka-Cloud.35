@@ -45,7 +45,7 @@
     "connect-history-api-fallback": "^1.5.0",
     "copy-webpack-plugin": "^14.0.0",
     "core-js": "^3.6.4",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "css-loader": "^5.0.0",
     "esbuild": "0.28.1",
     "file-loader": "^3.0.1",
